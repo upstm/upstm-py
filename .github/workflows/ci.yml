@@ -1,0 +1,19 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python3 -m pip install build mypy
+      - run: python3 -m build
+      - run: python3 -m mypy upstm
+      - run: python3 -m unittest

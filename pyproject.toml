@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upstm"
+version = "0.1.0a1"
+description = "Zero-dependency Python SDK for Upstream"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "upstm" }]
+keywords = ["upstm", "sandbox", "microvm", "firecracker", "sdk"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://upstream.build"
+Repository = "https://github.com/upstm/upstm-python"
+Issues = "https://github.com/upstm/upstm-python/issues"
+
+[tool.setuptools.packages.find]
+include = ["upstm*"]
