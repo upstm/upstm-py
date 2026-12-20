@@ -26,8 +26,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://upstream.build"
-Repository = "https://github.com/upstm/upstm-python"
-Issues = "https://github.com/upstm/upstm-python/issues"
+Repository = "https://github.com/upstm/upstm-py"
+Issues = "https://github.com/upstm/upstm-py/issues"
 
 [tool.setuptools.packages.find]
 include = ["upstm*"]
